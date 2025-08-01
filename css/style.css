@@ -1,0 +1,141 @@
+/*Latar belakang putih*/
+body{
+    font-family: 'Segoe UI', Tahoma, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: white;
+}
+/*Header dengan logo dan navigasi*/
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+/*Logo dengan gambar bulat*/
+.logo{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover; /*Agar tidak gepeng*/
+}
+/*Navigasi menu dengan tombol*/
+nav{
+    display: flex;
+    gap: 0; /*Hilangkan jarak antar tombol*/
+}
+nav button{
+    margin: 0;
+    padding: 10px 16px;
+    border: 1px solid black;
+    background:none;
+    cursor: pointer;
+}
+/*Konten utama*/
+main{
+    padding: 40px;
+    min-height: 400px;
+    max-width: 800px;
+    margin: o auto;
+    box-sizing: border-box;
+}
+/*Gambar banner*/
+.banner-image {
+    width: 100%;
+    min-width: 1180px;
+    height: auto;
+    display: block;
+    border-radius: 12px; /* opsional, biar sudutnya tidak tajam */
+    object-fit: cover;
+}
+/*Cabang-cabang kantor*/
+.headquarter{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 40px;
+    text-align: center;
+    padding: 50px 0;
+}
+.headquarter h1{
+    text-align: center;
+    margin-bottom: 24px;
+}
+.headquarter-section{
+    padding: 40px;
+}
+.headquarter-section h1{
+    text-align: left;
+    margin-bottom: 24px;
+}
+.headquarter div{
+   text-align: center;
+}
+.headquarter-container{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    padding: 0 40px;
+    justify-content: flex-start;
+    padding: 0;
+}
+.headquarter-item{
+    text-align: center;
+}
+/*Lingkaran*/
+.circle-container{
+    display:flex;
+    justify-content: center;
+    gap: 60px;
+    margin-top: 30px;
+}
+.circle-item{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.circle{
+    width: 120px;
+    height: 120px;
+    border: 1px solid black;    
+    border-radius: 50%;
+}
+/*Form input*/
+.form-section{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+}
+.form-container{
+    display: flex;
+    justify-content: space-between;
+    padding: 0 40px 40px;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+}
+form label{
+   margin: 10px 0 5px; 
+}
+form input, form textarea{
+    padding: 8px;
+    border: 1px solid black;
+    margin-bottom: 10px;
+}
+/*Isi pesan*/
+.result-box{
+    border: 1px solid black;
+    padding: 20px;
+    width: 40%;
+}
+/*Footer*/
+footer{
+    border-top: 1px solid black;
+    padding: 10px 40px;
+    text-align: right;
+    background-color: #fff0f0; 
+}

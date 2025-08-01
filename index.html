@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Project website</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header>
+        <!-- Logo -->
+            <img src="images/OaSYt9Wo_400x400.jpg" alt="Logo" class="logo">
+        <!-- Navigasi menu -->
+            <nav>
+            <button>Home</button>
+            <button>Our Profile</button>
+            <button>Portofolio</button>
+            <button>Message Us</button>
+        </nav>
+    </header>
+    <hr/>
+    <!-- Bagian utama website -->
+    <main>
+        <h1>Hi Rifita! Welcome To Website</h1>
+        <p>Ini adalah website latihan pertama</p>
+        <img src="images/1500x500.jpeg" alt="Banner Image" class="banner-image">
+    </main>
+    <hr/>
+
+    <!-- Bagian cabang kantor -->
+    <section class="headquarter-section">
+        <h1>Our Headquarter</h1>
+        <div class="headquarter-container">
+            <div class="headquarter-item">
+                <img src="https://wallpaperaccess.com/full/3763774.jpg" alt="Jakarta" class="circle">
+                <p><b>Jakarta</b></p>
+            </div>
+            <div class="headquarter-item">
+                <img src="https://storage.googleapis.com/allindonesiatoursim/2018/04/76d4156e-free-things-in-bandung.jpg" alt="Bandung" class="circle">
+                <p><b>Bandung</b></p>
+                </div>
+            <div class="headquarter-item">
+                <img src="https://www.silverkris.com/wp-content/uploads/2017/11/Suroboyo-Monument.jpg" alt="Surabaya" class="circle">
+                <p><b>Surabaya</b></p>
+                </div>
+        </div>
+    </section>
+    <hr/>
+
+    <!-- Form dan hasil inputan pengguna -->
+     <section class="form-section">
+        <!-- Form input -->
+         <form id="messageForm">
+            <label>Nama</label>
+            <input type="text" id="nama" placeholder="Nama">
+
+            <!-- Input tanggal lahir -->
+             <label>Tanggal Lahir</label>
+            <input type="date" id="tanggal">
+            
+            <!-- Gender -->
+            <label>Jenis Kelamin</label>
+            <div>
+                <input type="radio" name="gender" value="Laki - Laki" checked> Laki-Laki
+                <input type="radio" name="gender" value="Perempuan"> Perempuan
+            </div>
+
+            <!-- Kotak pesan -->
+             <label>Pesan</label>
+             <textarea id="pesan" placeholder="Pesan"></textarea>
+             
+             <!-- Tombol kirim pesan -->
+              <button type="submit">Submit</button>
+         </form>
+
+         <!-- Output dari pesan -->
+        <div class="result-box" id="result-box">
+            <p><strong>Current time</strong> : <span id="time"></span></p>
+            <p><strong>Nama</strong> : </p>
+            <p><strong>Jenis Kelamin</strong> : </p>
+            <p><strong>Pesan</strong> : </p>
+        </div>
+     </section>
+
+     <!-- Footer -->
+      <footer>
+        <b>Created by Rifita - RevoU Bootcamp</b>
+      </footer>   
+</body>
+</html>
